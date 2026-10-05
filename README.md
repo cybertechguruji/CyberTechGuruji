@@ -58,16 +58,6 @@ Certified by **Coursera (2026)**, focusing on:
 
 ---
 
-### 🎓 Microsoft Data Analyst Career Path
-![Microsoft](https://img.shields.io/badge/Microsoft-Learn-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-
-Certified by **Microsoft Learn (2026)**, specializing in:
-- End-to-end analysis
-- Power BI data modeling
-- Python-based EDA
-
----
-
 ## 🎓 Education
 
 | Degree | Institution | Score |
